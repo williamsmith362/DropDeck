@@ -4,6 +4,8 @@
 
 DropDeck turns your MacBook notch into a file shelf, a music player and a place to sign and install iPhone apps.
 
+**[Download DropDeck Preview 3.2 for Mac](https://github.com/williamsmith362/DropDeck/releases/download/v3.2.0-preview/DropDeck-3.2-Mac.zip)** · Apple silicon · macOS 14 or later · 4.29 MB
+
 ![DropDeck shelf with AirDrop and sample files](Source/Shelf.png)
 
 ## Around the notch
@@ -17,13 +19,13 @@ DropDeck turns your MacBook notch into a file shelf, a music player and a place 
 
 ## Run it
 
-Use an Apple silicon Mac with macOS 14 or later, Xcode in Applications and the Command Line Tools. Quit other notch apps first.
+Quit other notch apps, unzip the download and open **DropDeck Preview.app**. Apple has not notarized this ad hoc signed preview, so macOS may block it on first launch. The shelf starts with sample files. Quit from the sparkle menu.
 
-Run `./build.command` from this folder. It builds and opens a temporary, ad hoc signed copy. The shelf starts with sample files. Quit from the sparkle menu.
+To build from source, install Xcode in Applications and the Command Line Tools, then run `./build.command` from this folder.
 
 ## Sign an IPA
 
-Install the signing and device tools with Homebrew.
+For IPA signing and iPhone installation, install Apple’s Command Line Tools and run this Homebrew command.
 
 ```sh
 brew install openssl@3 zsign libimobiledevice ideviceinstaller
