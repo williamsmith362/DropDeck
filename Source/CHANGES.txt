@@ -1,0 +1,23 @@
+DropDeck Preview 3.2.0 for Apple silicon. December 19, 2026.
+Built from Boring Notch 2.7.3 by TheBoredTeam, licensed under GPL-3.0.
+The upstream source revision is b7611bbf32c627a3427408fc142486900d71a23f.
+https://github.com/TheBoredTeam/boring.notch/tree/b7611bbf32c627a3427408fc142486900d71a23f
+
+Version 3.2 adds local certificate ZIP import with password autofill, direct installation from the verified signed export, phone selection, connection and device reporting, provisioning checks, and optional app name, bundle ID, version, build and PNG icon changes. The expanded shelf and closed notch stay at the 3.1 dimensions.
+
+December 20, 2026. The public preview uses a folded D icon and a separate app ID. The build generates the shelf samples. Tests use placeholder identifiers.
+
+Version 3.1 reduces the expanded notch to 560 by 168 points, keeps hardware sizing when closed, uses opaque sRGB black, leaves album artwork lighting off by default, and adds a signing popover beside Settings. Quick signing exports a separate IPA without installing it. The shelf still supports the existing phone installation workflow.
+
+The two-tab header, shelf cards, AirDrop view, media player and gesture animations use upstream SwiftUI. Added contextual IPA inspection, signing, device selection and progress, extra battery readings inside the battery popover, and isolated sample data. The preview has its own app identifier, settings, shelf, signing files and Keychain service. It omits the stock updater and login toggle, skips onboarding and starts on the shelf. The local build uses ordinary bookmarks, a separately named XPC helper, explicit resource names and the bundled media adapter. Preview macros are guarded with DEBUG. KeyboardShortcuts fixes Arabic quotation marks and Defaults uses an explicit TaskLocal for command line builds.
+
+The original credits, licenses and vendor notices are included. No signing credentials or Apple provisioning files are included.
+Source dependencies
+https://github.com/ChimeHQ/AsyncXPCConnection da31dbcaa1b57949e46dcc19360b17d1a8de06bd
+https://github.com/sindresorhus/Defaults 8192b0986611e105355a9433e99bf5c79469fbbd
+https://github.com/sindresorhus/KeyboardShortcuts 1aef85578fdd4f9eaeeb8d53b7b4fc31bf08fe27
+https://github.com/sindresorhus/LaunchAtLogin-Modern a04ec1c363be3627734f6dad757d82f5d4fa8fcc
+https://github.com/TheBoredTeam/MacroVisionKit da481a6be8d8b1bf7fcb218507a72428bbcae7b0
+https://github.com/Lakr233/SkyLightWindow b7bd99f62a0673a99bed4bfd31098ca1dcdd10eb
+https://github.com/siteline/swiftui-introspect 807f73ce09a9b9723f12385e592b4e0aaebd3336
+https://github.com/airbnb/lottie-ios a004050748dc197c56256a14dca49a035d74726c (4.5.2)

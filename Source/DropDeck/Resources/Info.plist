@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>DropDeck Preview</string>
+	<key>CFBundleExecutable</key>
+	<string>DropDeckPreview</string>
+	<key>CFBundleIconFile</key>
+	<string>DropDeck.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>org.dropdeck.preview</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>DropDeck Preview</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.2.0</string>
+	<key>CFBundleVersion</key>
+	<string>320</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Control playback in Apple Music and Spotify from the notch.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Read reported battery levels for connected accessories.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_apple-mobdev2._tcp</string>
+	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Show upcoming events in the notch calendar.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Show upcoming events in the notch calendar.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Show a live camera preview in the notch when you enable the mirror.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>DropDeck, based on Boring Notch by TheBoredTeam. GPL-3.0.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Find your paired iPhone and install signed apps over your local Wi-Fi.</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Show reminders in the notch calendar.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>Show reminders in the notch calendar.</string>
+</dict>
+</plist>
