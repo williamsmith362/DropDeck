@@ -1,0 +1,30 @@
+# Local builds
+.DS_Store
+.build/
+build/
+DerivedData/
+*.app/
+*.dSYM/
+*.log
+__pycache__/
+*.pyc
+xcuserdata/
+
+# Signing material and personal exports
+*.ipa
+*.zip
+*.p12
+*.pfx
+*.pem
+*.mobileprovision
+*.provisionprofile
+*.key
+*.p8
+*.cer
+*.crt
+*.keychain*
+*.env
+.env*
+*password*.txt
+*.secret
+credentials*
